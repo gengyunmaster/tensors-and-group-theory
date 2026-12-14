@@ -1,0 +1,7 @@
+.venv/
+.playwright/
+.screenshots/
+site/
+__pycache__/
+*.py[cod]
+.DS_Store

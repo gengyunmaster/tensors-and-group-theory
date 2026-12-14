@@ -1,0 +1,138 @@
+site_name: 物理学家的张量与群论导论
+site_description: Nadir Jeevanjee《An Introduction to Tensors and Group Theory for Physicists》第二版中文译文
+site_url: https://gengyunmaster.github.io/tensors-and-group-theory/
+repo_name: GitHub
+repo_url: https://github.com/gengyunmaster/tensors-and-group-theory
+edit_uri: edit/main/docs/
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+
+nav:
+  - 首页: index.md
+  - 总目录: 00_总目录.md
+  - 前言与符号:
+      - 第一版前言: 01_第一版前言.md
+      - 第二版前言: 02_第二版前言.md
+      - 数学符号与 Dirac 记号对照: 03_数学符号与Dirac记号对照.md
+  - 第 1 章　张量快速导论:
+      - 张量快速导论: 04_第01章_张量快速导论.md
+  - 第 2 章　向量空间:
+      - 2.1　定义与例子: 05_第02章_2.1_定义与例子.md
+      - 2.2　张成、线性无关与基: 06_第02章_2.2_张成线性无关与基.md
+      - 2.3　分量: 07_第02章_2.3_分量.md
+      - 2.4　线性算子: 08_第02章_2.4_线性算子.md
+      - 2.5　对偶空间: 09_第02章_2.5_对偶空间.md
+      - 2.6　非退化 Hermitian 形式: 10_第02章_2.6_非退化Hermitian形式.md
+      - 2.7　非退化 Hermitian 形式与对偶空间: 11_第02章_2.7_非退化Hermitian形式与对偶空间.md
+      - 尾声　线性代数中的结构层次: 12_第02章_尾声_线性代数中的结构层次.md
+      - 章末习题: 13_第02章_章末习题.md
+  - 第 3 章　张量:
+      - 3.1　定义与例子: 14_第03章_3.1_定义与例子.md
+      - 3.2　基变换: 15_第03章_3.2_基变换.md
+      - 3.3　主动变换与被动变换: 16_第03章_3.3_主动变换与被动变换.md
+      - 3.4　张量积：定义与性质: 17_第03章_3.4_张量积_定义与性质.md
+      - 3.5　矢量与对偶矢量的张量积: 18_第03章_3.5_矢量与对偶矢量的张量积.md
+      - 3.6　张量积在经典物理中的应用: 19_第03章_3.6_张量积在经典物理中的应用.md
+      - 3.7　张量积在量子物理中的应用: 20_第03章_3.7_张量积在量子物理中的应用.md
+      - 3.8　对称张量: 21_第03章_3.8_对称张量.md
+      - 3.9　反对称张量: 22_第03章_3.9_反对称张量.md
+      - 3.10　赝矢量: 23_第03章_3.10_赝矢量.md
+      - 章末习题: 24_第03章_章末习题.md
+  - 第 4 章　群、李群与李代数:
+      - 4.1　Lie 群与无穷小生成元: 25_第04章_4.1_导入_Lie群与无穷小生成元.md
+      - 4.2　群：定义与例子: 26_第04章_4.2_群_定义与例子.md
+      - 4.3　经典物理与量子物理中的群: 27_第04章_4.3_经典物理与量子物理中的群.md
+      - 4.4　同态与同构: 28_第04章_4.4_同态与同构.md
+      - 4.5　从 Lie 群到 Lie 代数: 29_第04章_4.5_从Lie群到Lie代数.md
+      - 4.6　Lie 代数：定义、性质与例子: 30_第04章_4.6_Lie代数_定义性质与例子.md
+      - 4.7　经典物理与量子物理中的 Lie 代数: 31_第04章_4.7_经典物理与量子物理中的Lie代数.md
+      - 4.8　抽象 Lie 代数: 32_第04章_4.8_抽象Lie代数.md
+      - 4.9　再论同态与同构: 33_第04章_4.9_再论同态与同构.md
+      - 章末习题: 34_第04章_章末习题.md
+  - 第 5 章　表示论基础:
+      - 5.1　对称性群与量子力学: 35_第05章_5.1_导入_对称性群与量子力学.md
+      - 5.2　表示：定义与基本例子: 36_第05章_5.2_表示_定义与基本例子.md
+      - 5.3　更多例子: 37_第05章_5.3_更多例子.md
+      - 5.4　张量积表示: 38_第05章_5.4_张量积表示.md
+      - 5.5　对称与反对称张量积表示: 39_第05章_5.5_对称与反对称张量积表示.md
+      - 5.6　表示的等价性: 40_第05章_5.6_表示的等价性.md
+      - 5.7　直和与不可约性: 41_第05章_5.7_直和与不可约性.md
+      - 5.8　不可约性的进一步讨论: 42_第05章_5.8_不可约性的进一步讨论.md
+      - 5.9　su(2)、SU(2) 与 SO(3) 的不可约表示: 43_第05章_5.9_su2_SU2与SO3的不可约表示.md
+      - 5.10　实表示与复化: 44_第05章_5.10_实表示与复化.md
+      - 5.11　sl(2,C)、SL(2,C) 与 SO(3,1) 的不可约表示: 45_第05章_5.11_sl2C_SL2C与SO31o的不可约表示.md
+      - 5.12　O(3,1) 与其双覆盖群的表示: 46_第05章_5.12_不可约性与O31及其双覆盖群的表示.md
+      - 章末习题: 47_第05章_章末习题.md
+  - 第 6 章　表示算子及其应用:
+      - 6.1　张量算子、球张量与 Wigner–Eckart 定理: 48_第06章_6.1_导入_张量算子球张量与WignerEckart定理.md
+      - 6.2　表示算子、选择定则与 Wigner–Eckart 定理: 49_第06章_6.2_表示算子选择定则与WignerEckart定理.md
+      - 6.3　γ 矩阵与 Dirac 双线性量: 50_第06章_6.3_gamma矩阵与Dirac双线性量.md
+      - 章末习题: 51_第06章_章末习题.md
+  - 附录与书后资料:
+      - A.1　Lie 代数的直和与复化: 52_附录A_A.1_Lie代数的直和与复化.md
+      - A.2　复化 Lie 代数的表示与张量积分解: 53_附录A_A.2_复化Lie代数的表示与张量积分解.md
+      - 参考文献: 54_参考文献.md
+      - 索引: 55_索引.md
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  font: false
+  icon:
+    logo: material/book-open-page-variant
+    repo: fontawesome/brands/github
+  features:
+    - content.action.edit
+    - navigation.footer
+    - navigation.indexes
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - search.suggest
+    - toc.follow
+    - toc.permalink
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到暗色主题
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到亮色主题
+
+plugins:
+  - search:
+      lang: zh
+
+markdown_extensions:
+  - attr_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 2-3
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
